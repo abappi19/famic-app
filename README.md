@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/abappi19/famic-app/releases/latest/download/famic.apk"><img alt="Download for Android" src="https://img.shields.io/badge/Download%20for%20Android-APK-3DDC84?style=for-the-badge&logo=android&logoColor=white"></a>
+  <a href="https://github.com/abappi19/famic-app/releases/latest"><img alt="Download for Android" src="https://img.shields.io/badge/Download%20for%20Android-APK-3DDC84?style=for-the-badge&logo=android&logoColor=white"></a>
   &nbsp;
   <a href="https://famic.axonpack.dev"><img alt="Use on the web" src="https://img.shields.io/badge/Use%20on%20the%20web-famic.axonpack.dev-475A82?style=for-the-badge"></a>
 </p>
@@ -88,7 +88,7 @@ The full texts are at [Privacy policy](https://famic.axonpack.dev/privacy), [Ter
 
 ## Install
 
-1. Open the [latest release](https://github.com/abappi19/famic-app/releases/latest) on your phone, or tap the download button above, and download `famic.apk`.
+1. Open the [latest release](https://github.com/abappi19/famic-app/releases/latest) on your phone and download the `famic-<version>.apk` file.
 2. Open the file. Android asks you to allow installs from your browser or file manager. Allow it for that app. Famic is not on the Play Store, so this step is expected.
 3. Open Famic and create an account or join your family with an invite.
 
